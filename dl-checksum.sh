@@ -37,6 +37,6 @@ dl_ver() {
     dl "$ver" windows amd64 zip
 }
 
-for v in "${@:-v2.7.8}"; do
+for v in "${@:-v2.8.0}"; do
     dl_ver "$v"
 done
