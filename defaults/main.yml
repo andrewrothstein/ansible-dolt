@@ -1,6 +1,6 @@
 ---
 # defaults file for dolt
-dolt_ver: v2.8.2
+dolt_ver: v2.8.3
 dolt_arch_map:
   386: 386
   aarch64: arm64
@@ -3129,3 +3129,14 @@ dolt_checksums:
     linux-arm64: sha256:a02e267effacdee9b17e2e8a16e96157926f3b2846ad64158ecdb1113d681164
     # https://github.com/dolthub/dolt/releases/download/v2.8.2/dolt-windows-amd64.zip
     windows-amd64: sha256:ae03ec0a30769e3b6bb1a155c17b7bec01106786f08f043fbe4f80c652499390
+  v2.8.3:
+    # https://github.com/dolthub/dolt/releases/download/v2.8.3/dolt-darwin-amd64.tar.gz
+    darwin-amd64: sha256:55cbfab3a5ee1430d446df5b8ed55af14a965360b8164b05355cbfb3e7a3017d
+    # https://github.com/dolthub/dolt/releases/download/v2.8.3/dolt-darwin-arm64.tar.gz
+    darwin-arm64: sha256:0b234d98f1c1bf1c94f69aae7a5f5bce479003133dcad9708964dd96acff1493
+    # https://github.com/dolthub/dolt/releases/download/v2.8.3/dolt-linux-amd64.tar.gz
+    linux-amd64: sha256:48841c8c8f84de37703ebf42225a7d2d0bd44a5b837339e63d9d11eb794c4d65
+    # https://github.com/dolthub/dolt/releases/download/v2.8.3/dolt-linux-arm64.tar.gz
+    linux-arm64: sha256:4f2ac2eaea8337b49c93a973f520aea7fd2702a92e2a55903ef0cea33cdcf1b1
+    # https://github.com/dolthub/dolt/releases/download/v2.8.3/dolt-windows-amd64.zip
+    windows-amd64: sha256:d23ba122a30a8285a7f1300f4d5a25940b8ea322f174a80c230671427ccfb589
