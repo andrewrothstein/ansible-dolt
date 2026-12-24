@@ -1,6 +1,6 @@
 ---
 # defaults file for dolt
-dolt_ver: v2.8.6
+dolt_ver: v2.9.1
 dolt_arch_map:
   386: 386
   aarch64: arm64
@@ -3173,3 +3173,25 @@ dolt_checksums:
     linux-arm64: sha256:9e646f6c552ac5d9118d86bf758b6db3abd6279dcced5613ebf628cdfa3c1a6d
     # https://github.com/dolthub/dolt/releases/download/v2.8.6/dolt-windows-amd64.zip
     windows-amd64: sha256:9d23c09d2a81afbe49b68dbe046f0721c93d013c7acf981a2a62dd68cd4f0480
+  v2.9.0:
+    # https://github.com/dolthub/dolt/releases/download/v2.9.0/dolt-darwin-amd64.tar.gz
+    darwin-amd64: sha256:43a22835e0805a93d1d2bb5bdc15255c9142049ae804e1dcda011de6142e5d04
+    # https://github.com/dolthub/dolt/releases/download/v2.9.0/dolt-darwin-arm64.tar.gz
+    darwin-arm64: sha256:110e1cd8f79c2a33da33f8e11326f00e72b83f62a4bab4dfab8d5468d9d48c3b
+    # https://github.com/dolthub/dolt/releases/download/v2.9.0/dolt-linux-amd64.tar.gz
+    linux-amd64: sha256:1d0fe270b6f923f8fdee6b6f1bea3ab1da1bfed0c924e1ea04f30b86b53d96c5
+    # https://github.com/dolthub/dolt/releases/download/v2.9.0/dolt-linux-arm64.tar.gz
+    linux-arm64: sha256:a2d01a2768721c6a83e6c49d484e8427efb09b24a9f0432883157c270a3e1a4b
+    # https://github.com/dolthub/dolt/releases/download/v2.9.0/dolt-windows-amd64.zip
+    windows-amd64: sha256:13e364dd76d8ba5c35990f5308b704daff5eb6705d4bbfdd536c5777f4173f32
+  v2.9.1:
+    # https://github.com/dolthub/dolt/releases/download/v2.9.1/dolt-darwin-amd64.tar.gz
+    darwin-amd64: sha256:a43a4f09ceb8bd1dacd5b46727c5eb5f20e15f63b7620a26bb4120bb1e0669f6
+    # https://github.com/dolthub/dolt/releases/download/v2.9.1/dolt-darwin-arm64.tar.gz
+    darwin-arm64: sha256:9774d944d6a36cafba581b5a34657985da1833e1e85888bee37dee534421c1e0
+    # https://github.com/dolthub/dolt/releases/download/v2.9.1/dolt-linux-amd64.tar.gz
+    linux-amd64: sha256:1fec77161092096c88d5e8cc3be777316041c1c45bd9f12df974829cdd64fe73
+    # https://github.com/dolthub/dolt/releases/download/v2.9.1/dolt-linux-arm64.tar.gz
+    linux-arm64: sha256:47e97a089555bc77241ebd03562b1617d529dc60d8b45dfe1f94fc69b0ec13ef
+    # https://github.com/dolthub/dolt/releases/download/v2.9.1/dolt-windows-amd64.zip
+    windows-amd64: sha256:bd4eda2b2cbef0f07ab1387ebf41f878f1063068613980fa9dc52ccd9eae7f00
